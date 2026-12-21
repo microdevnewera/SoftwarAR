@@ -1,13 +1,15 @@
 # SoftwarAR
 
-**SoftWar AR · Beta 1** — Combattimenti in realtà aumentata e partite tra amici su rete privata.
+**SoftWar AR · Alfa 1** — Combattimenti in realtà aumentata e partite tra amici su rete privata.
+
+**[Scarica Alfa 1](https://github.com/microdevnewera/SoftwarAR/releases/tag/v1.0.0-alpha.1)** · [Funzioni disponibili e limiti](ALFA.md)
 
 Apri [Releases](https://github.com/microdevnewera/SoftwarAR/releases) e scarica il pacchetto per il tuo dispositivo. Questa repository raccoglie i pacchetti di prova.
 
 ## Giocare
 
 - **iPhone** · L’IPA 1.0 build 6 ha firma di sviluppo. Sono ammessi solo i dispositivi inclusi nel profilo Apple. Per un nuovo iPhone contatta l’organizzatore prima dell’installazione.
-- **Android** · Estrai solo se necessario e installa SoftWar-AR.apk. Concedi l’accesso alla fotocamera. Questa beta con firma di test supporta SOLO e duelli FFA con rilevamento del volto su dispositivi compatibili. Il rilevamento avviene sul telefono. La grafica è semplificata e il 3v3 richiede il client iOS.
+- **Android** · Installa SoftWar-AR.apk. Concedi l’accesso alla fotocamera. Questa alfa con firma di test supporta SOLO e duelli FFA con rilevamento del volto su dispositivi compatibili. Il rilevamento avviene sul telefono. La grafica è semplificata e il 3v3 richiede il client iOS.
 
 In SOLO sopravvivi alle orde, scegli un kit medico o lo scudo e osserva gli archi rossi per individuare la direzione dei colpi. Non serve un server.
 
