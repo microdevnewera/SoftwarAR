@@ -1,0 +1,10 @@
+command_line:
+  - switch:
+      name: SoftWar AR
+      unique_id: softwar_ar_lan_server
+      icon: mdi:gamepad-variant
+      command_on: "echo start | socat -T 8 - ABSTRACT-CONNECT:softwar-ar.home"
+      command_off: "echo stop | socat -T 8 - ABSTRACT-CONNECT:softwar-ar.home"
+      command_state: "echo status | socat -T 8 - ABSTRACT-CONNECT:softwar-ar.home"
+      value_template: "{{ value | trim == 'on' }}"
+      scan_interval: 15

@@ -1,0 +1,13 @@
+[Unit]
+Description=SoftWar AR switch
+[Service]
+ExecStart=/usr/bin/python3 -I -B /opt/softwar/control.py
+StandardInput=socket
+StandardOutput=socket
+StandardError=journal
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+RestrictAddressFamilies=AF_UNIX
+RuntimeMaxSec=12

@@ -1,0 +1,287 @@
+[
+  {
+    "name": "Prisma",
+    "shape": 0,
+    "power": 25,
+    "delay": 0.25,
+    "capacity": 16,
+    "reload": 0.45,
+    "aim": 0.17,
+    "perk": "Bilanciata",
+    "secondary": false,
+    "collection": {
+      "model": "Draft",
+      "reference": "The Last Word",
+      "rpm": 225,
+      "source": "https://www.bungie.net/en/Explore/Detail/DestinyInventoryItemDefinition/1364093401",
+      "magazine": 8
+    }
+  },
+  {
+    "name": "Eco",
+    "shape": 1,
+    "power": 50,
+    "delay": 0.75,
+    "capacity": 8,
+    "reload": 0.45,
+    "aim": 0.22,
+    "perk": "Colpo ampio",
+    "secondary": false
+  },
+  {
+    "name": "Scia",
+    "shape": 2,
+    "power": 15,
+    "delay": 0.13,
+    "capacity": 32,
+    "reload": 0.45,
+    "aim": 0.12,
+    "perk": "Fuoco sostenuto",
+    "secondary": false
+  },
+  {
+    "name": "Orbita",
+    "shape": 3,
+    "power": 100,
+    "delay": 1.9,
+    "capacity": 4,
+    "reload": 0.45,
+    "aim": 0.3,
+    "perk": "Ottica di precisione",
+    "secondary": false
+  },
+  {
+    "name": "Lampo",
+    "shape": 2,
+    "power": 11,
+    "delay": 0.098,
+    "capacity": 26,
+    "reload": 0.45,
+    "aim": 0.11,
+    "perk": "Cadenza alta",
+    "secondary": false
+  },
+  {
+    "name": "Marea",
+    "shape": 1,
+    "power": 64,
+    "delay": 0.86,
+    "capacity": 5,
+    "reload": 0.45,
+    "aim": 0.21,
+    "perk": "Colpo ampio",
+    "secondary": false
+  },
+  {
+    "name": "Faro",
+    "shape": 3,
+    "power": 70,
+    "delay": 0.94,
+    "capacity": 7,
+    "reload": 0.45,
+    "aim": 0.27,
+    "perk": "Ottica di precisione",
+    "secondary": false,
+    "collection": {
+      "model": "Hawkmoon",
+      "reference": "Hawkmoon",
+      "rpm": 140,
+      "source": "https://www.bungie.net/en/Explore/Detail/DestinyInventoryItemDefinition/3856705927",
+      "magazine": 8
+    }
+  },
+  {
+    "name": "Nucleo",
+    "shape": 0,
+    "power": 20,
+    "delay": 0.165,
+    "capacity": 24,
+    "reload": 0.45,
+    "aim": 0.16,
+    "perk": "Risposta rapida",
+    "secondary": false
+  },
+  {
+    "name": "Coro",
+    "shape": 2,
+    "power": 14,
+    "delay": 0.105,
+    "capacity": 27,
+    "reload": 0.45,
+    "aim": 0.14,
+    "perk": "Raffica tripla",
+    "secondary": false
+  },
+  {
+    "name": "Brezza",
+    "shape": 0,
+    "power": 22,
+    "delay": 0.205,
+    "capacity": 20,
+    "reload": 0.45,
+    "aim": 0.13,
+    "perk": "Ricarica rapida",
+    "secondary": false,
+    "collection": {
+      "model": "Thorn",
+      "reference": "Thorn",
+      "rpm": 140,
+      "source": "https://www.bungie.net/en/Explore/Detail/DestinyInventoryItemDefinition/3973202132",
+      "poison": {
+        "power": 1,
+        "interval": 0.5,
+        "ticks": 4
+      }
+    }
+  },
+  {
+    "name": "Cometa",
+    "shape": 3,
+    "power": 100,
+    "delay": 1.55,
+    "capacity": 1,
+    "reload": 0.45,
+    "aim": 0.32,
+    "perk": "Impatto ad area",
+    "secondary": false
+  },
+  {
+    "name": "Vortice",
+    "shape": 2,
+    "power": 13,
+    "delay": 0.11,
+    "capacity": 48,
+    "reload": 0.45,
+    "aim": 0.23,
+    "perk": "Caricatore esteso",
+    "secondary": false
+  },
+  {
+    "name": "Quarzo",
+    "shape": 0,
+    "power": 36,
+    "delay": 0.39,
+    "capacity": 15,
+    "reload": 0.45,
+    "aim": 0.19,
+    "perk": "Danno elevato",
+    "secondary": false,
+    "collection": {
+      "model": "Ace",
+      "reference": "Ace of Spades",
+      "rpm": 140,
+      "source": "https://www.bungie.net/en/Explore/Detail/DestinyInventoryItemDefinition/347366834",
+      "magazine": 13
+    }
+  },
+  {
+    "name": "Tuono",
+    "shape": 1,
+    "power": 83,
+    "delay": 1.05,
+    "capacity": 3,
+    "reload": 0.45,
+    "aim": 0.24,
+    "perk": "Colpo ampio",
+    "secondary": false
+  },
+  {
+    "name": "Nebula",
+    "shape": 3,
+    "power": 55,
+    "delay": 0.67,
+    "capacity": 9,
+    "reload": 0.45,
+    "aim": 0.21,
+    "perk": "Ottica di precisione",
+    "secondary": false
+  },
+  {
+    "name": "Alba",
+    "shape": 2,
+    "power": 17,
+    "delay": 0.145,
+    "capacity": 30,
+    "reload": 0.45,
+    "aim": 0.15,
+    "perk": "Fuoco sostenuto",
+    "secondary": false
+  },
+  {
+    "name": "Zenit",
+    "shape": 3,
+    "power": 45,
+    "delay": 0.48,
+    "capacity": 11,
+    "reload": 0.45,
+    "aim": 0.19,
+    "perk": "Ottica di precisione",
+    "secondary": false
+  },
+  {
+    "name": "Punto",
+    "shape": 0,
+    "power": 20,
+    "delay": 0.24,
+    "capacity": 14,
+    "reload": 0.45,
+    "aim": 0.12,
+    "perk": "Ricarica rapida",
+    "secondary": true
+  },
+  {
+    "name": "Duna",
+    "shape": 1,
+    "power": 42,
+    "delay": 0.52,
+    "capacity": 6,
+    "reload": 0.45,
+    "aim": 0.16,
+    "perk": "Colpo ampio",
+    "secondary": true
+  },
+  {
+    "name": "Iride",
+    "shape": 2,
+    "power": 10,
+    "delay": 0.105,
+    "capacity": 20,
+    "reload": 0.45,
+    "aim": 0.1,
+    "perk": "Compatta automatica",
+    "secondary": true
+  },
+  {
+    "name": "Sole",
+    "shape": 0,
+    "power": 32,
+    "delay": 0.37,
+    "capacity": 10,
+    "reload": 0.45,
+    "aim": 0.14,
+    "perk": "Colpo preciso",
+    "secondary": true
+  },
+  {
+    "name": "Trillo",
+    "shape": 2,
+    "power": 12,
+    "delay": 0.1,
+    "capacity": 18,
+    "reload": 0.45,
+    "aim": 0.12,
+    "perk": "Raffica tripla",
+    "secondary": true
+  },
+  {
+    "name": "Rame",
+    "shape": 1,
+    "power": 58,
+    "delay": 0.78,
+    "capacity": 4,
+    "reload": 0.45,
+    "aim": 0.18,
+    "perk": "Colpo ampio",
+    "secondary": true
+  }
+]

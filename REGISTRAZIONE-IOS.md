@@ -1,5 +1,17 @@
 # SoftWar AR · Registrazione iPhone
 
+## Invito privato dal Raspberry
+
+L’organizzatore può generare un link personale monouso valido 24 ore. Aprilo con la connessione Tailscale autorizzata. Inserisci soprannome, email e UDID. In Finder seleziona l’iPhone e fai doppio clic sul modello sotto il nome per visualizzare l’UDID. Non serve la modalità sviluppatore per leggerlo.
+
+Sul Raspberry il modulo riceve i dati via HTTPS e li cifra prima di accodarli. La coda conserva la richiesta per un massimo di 30 giorni. L’organizzatore deve configurare l’invio Gmail. La ricevuta del portale conferma l’accodamento, senza garantire la consegna o l’approvazione.
+
+Il metodo opzionale con profilo iOS richiede una conferma nelle Impostazioni. È sperimentale, con compatibilità non ancora confermata su iOS 27.3. In caso di problemi usa Finder. Non disattivare le protezioni di iOS.
+
+[Guida Apple agli identificativi](https://developer.apple.com/documentation/xcode/locating-device-identifiers) · [Guida Apple ai profili](https://support.apple.com/en-us/102400)
+
+## Alternativa senza Tailscale
+
 Il modulo guidato è disponibile come file privato da aprire sul Mac. Questa versione usa la tua app di posta e richiede conferma prima della spedizione.
 
 1. [Scarica il modulo](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.2/Richiesta-iPhone.html) e aprilo in Safari o Chrome sul Mac. Usa solo il file originale fornito dall’organizzatore.

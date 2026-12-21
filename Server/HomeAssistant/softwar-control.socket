@@ -1,0 +1,8 @@
+[Unit]
+Description=SoftWar AR local control
+[Socket]
+ListenStream=@softwar-ar.home
+Accept=yes
+MaxConnections=4
+[Install]
+WantedBy=sockets.target

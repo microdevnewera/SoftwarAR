@@ -15,7 +15,13 @@ In SOLO sopravvivi alle orde, scegli un kit medico o lo scudo e osserva gli arch
 
 Per il multiplayer usa l’IPv4 privato del server in LAN o collegati con Tailscale e inserisci l’IPv4 Tailscale fornito dall’organizzatore. Crea una stanza e comunica il codice di quattro caratteri. Chi entra deve scegliere la stessa modalità sullo stesso server. Ogni server gestisce stanze indipendenti.
 
-## Ospitare una partita
+## [Server locali](Server/README.md)
+
+[Windows x64](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.2/SoftWar-Windows-x64.zip) · [Mac Apple Silicon](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.2/SoftWar-macOS-arm64.zip) · [Raspberry Pi](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.2/SoftWar-Raspberry.zip) · [Home Assistant](Server/HomeAssistant/README.md)
+
+In Alfa 2 la connessione avviene tramite IPv4 e UDP 42770. Non è presente il rilevamento automatico Bonjour. Il codice stanza funziona solo sul server che l’ha generato.
+
+### Ospitare una partita
 
 Estrai l’intero archivio. Mantieni aperto il terminale durante le partite.
 
