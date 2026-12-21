@@ -1,0 +1,51 @@
+# SoftwarAR
+
+**SoftWar AR · Beta 1** — Combattimenti in realtà aumentata e partite tra amici su rete privata.
+
+Apri [Releases](https://github.com/microdevnewera/SoftwarAR/releases) e scarica il pacchetto per il tuo dispositivo. Questa repository raccoglie i pacchetti di prova.
+
+## Giocare
+
+- **iPhone** · L’IPA 1.0 build 6 ha firma di sviluppo. Sono ammessi solo i dispositivi inclusi nel profilo Apple. Per un nuovo iPhone contatta l’organizzatore prima dell’installazione.
+- **Android** · Estrai solo se necessario e installa SoftWar-AR.apk. Concedi l’accesso alla fotocamera. Questa beta con firma di test supporta SOLO e duelli FFA con rilevamento del volto su dispositivi compatibili. Il rilevamento avviene sul telefono. La grafica è semplificata e il 3v3 richiede il client iOS.
+
+In SOLO sopravvivi alle orde, scegli un kit medico o lo scudo e osserva gli archi rossi per individuare la direzione dei colpi. Non serve un server.
+
+Per il multiplayer usa l’IPv4 privato del server in LAN o collegati con Tailscale e inserisci l’IPv4 Tailscale fornito dall’organizzatore. Crea una stanza e comunica il codice di quattro caratteri. Chi entra deve scegliere la stessa modalità sullo stesso server. Ogni server gestisce stanze indipendenti.
+
+## Ospitare una partita
+
+Estrai l’intero archivio. Mantieni aperto il terminale durante le partite.
+
+| Sistema | Avvio |
+| --- | --- |
+| Windows x64 | Avvia.cmd |
+| macOS Apple Silicon | Avvia.command |
+| Raspberry Pi OS con Python 3.9+ | python3 desktop.py |
+
+I pacchetti Windows e Mac includono Python. Sono build di prova senza firma commerciale o notarizzazione. Il pacchetto Raspberry contiene gli script Python. Seleziona l’indirizzo LAN del computer e, se serve, il suo indirizzo Tailscale. Limita la porta UDP 42770 ai partecipanti autorizzati. Non pubblicare la porta di gioco su Internet.
+
+Premi Invio per vedere le stanze. Dal terminale del server usa `unlock ABCD` o `lock ABCD` per l’armeria, `hz 20` per la frequenza e `respawn 3` per il rientro. Il codice amministratore del server desktop è temporaneo. Per terminare digita `exit`.
+
+## Verifiche
+
+Ogni release include SHA256SUMS.txt per verificare i file. Il server Mac è stato provato su Apple Silicon. Il server Raspberry è stato provato con client LAN e Tailscale contemporanei. La versione Windows e l’APK attendono una prova su dispositivo.
+
+## Modelli e anteprime
+
+Anteprime renderizzate dai modelli 3D • CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+Hawkmoon — Zaraś Piotr
+https://skfb.ly/oDVry
+
+Destiny2 Thorn of Dredgen Yor 荆棘 — DopamineWarlock
+https://skfb.ly/oFZEy
+
+Ace of Spades – Darkest Wish — DopamineWarlock
+https://sketchfab.com/3d-models/ace-of-spades-darkest-wishdestiny24k2a-a6378ca3dd184b90b06e4177f9115aa5
+
+XYZ Coursework – Hand Cannon Draft — radka.t
+https://sketchfab.com/3d-models/xyz-coursework-hand-cannon-draft-bdebc830eab546bdb87c5026d02dfbfd
+
+I nomi nel gioco sono localizzati. I modelli sono stati convertiti e adattati per la visualizzazione in prima persona.
