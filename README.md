@@ -4,17 +4,26 @@ Gioca in realtà aumentata contro le orde di droni o sfida gli amici in una stan
 
 **[Scarica l’Alfa 5.1](https://github.com/microdevnewera/SoftwarAR/releases/tag/v1.0.0-alpha.5.1)** · [Novità e limiti](ALFA.md) · [Armeria e perk](ARMI.md) · [Registrazione iPhone](REGISTRAZIONE-IOS.md) · [Server locali](Server/README.md)
 
-## Falco lunare
+## Armeria
+
+[Scarica tutti e quattro i cannoni](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.1/Armeria-SoftWar-5.1.zip) · [Danni e perk](ARMI.md)
+
+| Arma | Presa normale | In mira |
+| :---: | :---: | :---: |
+| <img src="Preview/Armeria/Ultima-parola-profilo.png" alt="Profilo · Ultima parola" width="235"> <br>**Ultima parola**<br>8 colpi · 225 colpi/min | <img src="Preview/Armeria/Ultima-parola-presa.png" alt="Presa normale · Ultima parola" width="235"> | <img src="Preview/Armeria/Ultima-parola-mira.png" alt="In mira · Ultima parola" width="235"> |
+| <img src="Preview/Armeria/Falco-lunare-profilo.png" alt="Profilo · Falco lunare" width="235"> <br>**Falco lunare**<br>8 colpi · 140 colpi/min | <img src="Preview/Falco-normale.png" alt="Presa normale · Falco lunare" width="235"> | <img src="Preview/Falco-mira-Alfa5.png" alt="In mira · Falco lunare" width="235"> |
+| <img src="Preview/Armeria/Aculeo-profilo.png" alt="Profilo · Aculeo" width="235"> <br>**Aculeo**<br>20 colpi · 140 colpi/min | <img src="Preview/Armeria/Aculeo-presa.png" alt="Presa normale · Aculeo" width="235"> | <img src="Preview/Armeria/Aculeo-mira.png" alt="In mira · Aculeo" width="235"> |
+| <img src="Preview/Armeria/Asso-di-spade-profilo.png" alt="Profilo · Asso di spade" width="235"> <br>**Asso di spade**<br>13 colpi · 140 colpi/min | <img src="Preview/Armeria/Asso-di-spade-presa.png" alt="Presa normale · Asso di spade" width="235"> | <img src="Preview/Armeria/Asso-di-spade-mira.png" alt="In mira · Asso di spade" width="235"> |
+
+Le immagini mostrano le quattro varianti da collezione. Ultima parola usa il modello *Hand Cannon Draft* di radka.t. In PvP il profilo standard ha 16 colpi, fino allo sblocco dell’armeria sul server dedicato.
+
+Lo ZIP contiene i quattro modelli USDZ dell’IPA, le dodici immagini PNG dell’APK, il catalogo e i crediti. Puoi controllare l’integrità dello ZIP confrontando la sua impronta SHA-256 con `095eefc12373cb1b6a1c98f6eb81bc80dcac24b7cc6807333dfe07ba912c4b5f`.
+
+## Menu sui telefoni
 
 | iPhone 16 Pro | Xiaomi 11 Lite 5G NE |
 | :---: | :---: |
 | <img src="Preview/iOS-menu.png" width="275" alt="Menu SOLO su iPhone"> | <img src="Preview/Android-menu.png" width="275" alt="Menu SOLO su Xiaomi"> |
-
-| Presa normale | In mira |
-| :---: | :---: |
-| <img src="Preview/Falco-normale.png" height="230" alt="Falco lunare in posizione di riposo"> | <img src="Preview/Falco-mira-Alfa5.png" height="230" alt="Falco lunare in mira"> |
-
-I menu sono schermate dei due telefoni. Le viste in prima persona mostrano le risorse grafiche usate in partita senza immagini della fotocamera.
 
 ## Per giocare
 
