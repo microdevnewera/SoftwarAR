@@ -1,13 +1,13 @@
-# Server locali · SoftWar AR Alfa 5.2
+# Server locali · SoftWar AR Alfa 5.3
 
 Per SOLO basta il telefono. Per FFA e 3v3 scegli un solo host e comunica ai partecipanti il suo IP privato. Ogni server ha stanze proprie. Il multiplayer usa UDP 42770.
 
 | Host | Download | Avvio |
 | --- | --- | --- |
-| Raspberry Pi OS | [Pacchetto Raspberry](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.2/SoftWar-Raspberry.zip) | Estrai, entra in SoftWar-Raspberry ed esegui `python3 desktop.py` con Python 3.9 o successivo |
-| Windows x64 | [Pacchetto Windows](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.2/SoftWar-Windows-x64.zip) | Estrai tutto. Apri Avvia.cmd lasciando runtime al suo posto |
-| macOS Apple Silicon | [Pacchetto Mac](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.2/SoftWar-macOS-arm64.zip) | Estrai e apri Avvia.command nella cartella SoftWarServer |
-| Raspberry con Home Assistant | [Pacchetto con servizio e interruttore](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.2/SoftWar-Raspberry-HomeAssistant.zip) | Segui la [guida per systemd e Home Assistant](HomeAssistant/README.md) |
+| Raspberry Pi OS | [Pacchetto Raspberry](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-Raspberry.zip) | Estrai, entra in SoftWar-Raspberry ed esegui `python3 desktop.py` con Python 3.9 o successivo |
+| Windows x64 | [Pacchetto Windows](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-Windows-x64.zip) | Estrai tutto. Apri Avvia.cmd lasciando runtime al suo posto |
+| macOS Apple Silicon | [Pacchetto Mac](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-macOS-arm64.zip) | Estrai e apri Avvia.command nella cartella SoftWarServer |
+| Raspberry con Home Assistant | [Pacchetto con servizio e interruttore](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-Raspberry-HomeAssistant.zip) | Segui la [guida per systemd e Home Assistant](HomeAssistant/README.md) |
 
 Windows e macOS includono Python. Queste build di prova non hanno firma commerciale o notarizzazione. Il pacchetto Raspberry usa il Python del sistema. I sorgenti in questa cartella sono comuni ai tre server.
 
