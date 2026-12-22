@@ -1,6 +1,6 @@
-# SoftWar AR · Alfa 2
+# SoftWar AR · Alfa 3
 
-[Scarica i pacchetti](https://github.com/microdevnewera/SoftwarAR/releases/tag/v1.0.0-alpha.2) · [Guida e crediti](https://github.com/microdevnewera/SoftwarAR/blob/main/README.md)
+[Scarica i pacchetti](https://github.com/microdevnewera/SoftwarAR/releases/tag/v1.0.0-alpha.3) · [Guida e crediti](https://github.com/microdevnewera/SoftwarAR/blob/main/README.md)
 
 Tutti i pacchetti sono in fase alfa. Per scaricarli accetta l’invito al repository e accedi a GitHub.
 
@@ -13,7 +13,7 @@ Tutti i pacchetti sono in fase alfa. Per scaricarli accetta l’invito al reposi
 
 ## Funzioni dei client
 
-| Funzione | iOS 1.0 build 10 | Android 1.0-alpha.2 |
+| Funzione | iOS 1.0 build 13 | Android 1.0-alpha.3 |
 | --- | --- | --- |
 | SOLO offline | ARKit, quadricotteri 3D | Fotocamera, giroscopio e grafica 2D |
 | Droni e danni | Orde, traccianti, archi direzionali, plasma e disturbo | Versione semplificata degli stessi attacchi |
@@ -31,12 +31,18 @@ Tutti i pacchetti sono in fase alfa. Per scaricarli accetta l’invito al reposi
 
 I server usano UDP 42770, stanze con codice, sblocco armeria dalla console locale e impostazioni di frequenza e rientro. Ogni host gestisce le proprie stanze. L’accesso a GitHub e quello a Tailscale sono separati.
 
-La build iOS è stata installata su iPhone 16 Pro. La firma dell’APK è stata verificata. Il test su Xiaomi e la partita completa tra i due telefoni restano da eseguire.
+La build iOS è stata installata su iPhone 16 Pro. La firma dell’APK è stata verificata. Installazione e apertura del menu verificate su Xiaomi 11 Lite 5G NE, build 9. La partita completa tra i due telefoni resta da verificare.
 
 ## Segnalazioni
 
 Indica modello del telefono, versione del sistema, modalità, arma e passaggi per riprodurre il problema. Evita di pubblicare UDID, codici amministratore o immagini di altre persone.
 
-## Aggiornamenti Alfa 2
+## Aggiornamenti Alfa 3
+
+- Armeria con anteprime, perk e [colpi necessari contro 100 PF](https://github.com/microdevnewera/SoftwarAR/blob/main/ARMI.md). Le quattro armi da collezione infliggono 100 danni base contro i droni. In PvP conservano le statistiche precedenti.
+- Host Wi-Fi facoltativo per una stanza con Prisma base. iPhone supporta FFA e 3v3, Android ospita duelli FFA. I colpi letali distanti meno di 35 ms possono produrre un doppio KO. Questa finestra non elimina il vantaggio di latenza di chi ospita.
+- Il rilevamento automatico della rete non è disponibile. Digita l’IPv4 dell’host prima di inserire il codice.
+
+## Funzioni introdotte in Alfa 2
 
 Ricarica base di 450 ms per tutte le armi, pulsante separato dal fuoco, effetti sonori e doppia presa verde militare in SOLO. Il server gestisce i caricatori in FFA e 3v3. Per usare la ricarica online aggiorna anche il server. Su iPhone il rendering segue gli aggiornamenti di RealityKit. Il miglioramento degli FPS non è stato misurato sul dispositivo.

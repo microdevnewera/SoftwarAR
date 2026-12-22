@@ -10,6 +10,7 @@
     "perk": "Bilanciata",
     "secondary": false,
     "collection": {
+      "dronePower": 100,
       "model": "Draft",
       "reference": "The Last Word",
       "rpm": 225,
@@ -83,6 +84,7 @@
     "perk": "Ottica di precisione",
     "secondary": false,
     "collection": {
+      "dronePower": 100,
       "model": "Hawkmoon",
       "reference": "Hawkmoon",
       "rpm": 140,
@@ -123,6 +125,7 @@
     "perk": "Ricarica rapida",
     "secondary": false,
     "collection": {
+      "dronePower": 100,
       "model": "Thorn",
       "reference": "Thorn",
       "rpm": 140,
@@ -167,6 +170,7 @@
     "perk": "Danno elevato",
     "secondary": false,
     "collection": {
+      "dronePower": 100,
       "model": "Ace",
       "reference": "Ace of Spades",
       "rpm": 140,

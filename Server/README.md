@@ -1,13 +1,13 @@
-# Server locali · SoftWar AR Alfa 2
+# Server locali · SoftWar AR Alfa 3
 
 Per SOLO basta il telefono. Per FFA e 3v3 scegli un solo host e comunica ai partecipanti il suo IP privato. Ogni server ha stanze proprie. Il multiplayer usa UDP 42770.
 
 | Host | Download | Avvio |
 | --- | --- | --- |
-| Raspberry Pi OS | [Pacchetto Raspberry](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.2/SoftWar-Raspberry.zip) | Estrai, entra in SoftWar-Raspberry ed esegui `python3 desktop.py` con Python 3.9 o successivo |
-| Windows x64 | [Pacchetto Windows](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.2/SoftWar-Windows-x64.zip) | Estrai tutto. Apri Avvia.cmd lasciando runtime al suo posto |
-| macOS Apple Silicon | [Pacchetto Mac](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.2/SoftWar-macOS-arm64.zip) | Estrai e apri Avvia.command nella cartella SoftWarServer |
-| Raspberry con Home Assistant | [Pacchetto con servizio e interruttore](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.2/SoftWar-Raspberry-HomeAssistant.zip) | Segui la [guida per systemd e Home Assistant](HomeAssistant/README.md) |
+| Raspberry Pi OS | [Pacchetto Raspberry](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.3/SoftWar-Raspberry.zip) | Estrai, entra in SoftWar-Raspberry ed esegui `python3 desktop.py` con Python 3.9 o successivo |
+| Windows x64 | [Pacchetto Windows](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.3/SoftWar-Windows-x64.zip) | Estrai tutto. Apri Avvia.cmd lasciando runtime al suo posto |
+| macOS Apple Silicon | [Pacchetto Mac](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.3/SoftWar-macOS-arm64.zip) | Estrai e apri Avvia.command nella cartella SoftWarServer |
+| Raspberry con Home Assistant | [Pacchetto con servizio e interruttore](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.3/SoftWar-Raspberry-HomeAssistant.zip) | Segui la [guida per systemd e Home Assistant](HomeAssistant/README.md) |
 
 Windows e macOS includono Python. Queste build di prova non hanno firma commerciale o notarizzazione. Il pacchetto Raspberry usa il Python del sistema. I sorgenti in questa cartella sono comuni ai tre server.
 
@@ -34,3 +34,7 @@ Windows e macOS includono Python. Queste build di prova non hanno firma commerci
 Controlla IP, permessi di rete locale, firewall e isolamento della rete ospiti. Se la porta è occupata, verifica che non sia già in esecuzione un altro server. Con Tailscale verifica anche le regole di accesso del dispositivo.
 
 **Test** — Raspberry verificato su LAN e Tailscale nella stessa stanza. Server provato su Mac Apple Silicon. Il pacchetto Windows è stato controllato come archivio e attende la prova su Windows. Per i test dei sorgenti usa `python3 -m pytest -q` da questa cartella con pytest installato.
+
+## Alternativa su telefono
+
+Con il Wi-Fi attivo si può ospitare una partita in primo piano sul telefono. iPhone ospita FFA o 3v3. Android ospita un duello FFA. Gli altri giocatori selezionano Prisma base e usano l’IP dell’host con il codice stanza. Non è previsto il rilevamento automatico. Le opzioni di amministrazione avanzata restano riservate ai server dedicati.
