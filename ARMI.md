@@ -1,4 +1,4 @@
-# Armeria · Alfa 5
+# Armeria · Alfa 5.1
 
 Ogni giocatore parte con 100 PF. I conteggi indicano impatti diretti su 100 PF senza scudo o perk attivi. Una raffica può contenere più impatti. I droni iniziano con 100 PF e ne guadagnano 5 per ogni nuova orda.
 
