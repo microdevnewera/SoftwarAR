@@ -4,6 +4,11 @@ Gioca in realtà aumentata contro le orde di droni o sfida gli amici in una stan
 
 **[Scarica l’Alfa 5.1](https://github.com/microdevnewera/SoftwarAR/releases/tag/v1.0.0-alpha.5.1)** · [Novità e limiti](ALFA.md) · [Armeria e perk](ARMI.md) · [Registrazione iPhone](REGISTRAZIONE-IOS.md) · [Server locali](Server/README.md)
 
+## Come ottenere l’app
+
+- **Android** · [Scarica l’APK](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.1/SoftWar-AR.apk) e installalo sul telefono.
+- **iPhone** · [Richiedi l’accesso per il tuo iPhone](REGISTRAZIONE-IOS.md). Aspetta la conferma dell’organizzatore e le istruzioni per la build firmata per il tuo dispositivo. L’IPA di sviluppo nella release è riservata ai dispositivi già inclusi nella firma. Scaricarla da GitHub non installa il gioco.
+
 ## Armeria
 
 [Scarica tutti e quattro i cannoni](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.1/Armeria-SoftWar-5.1.zip) · [Danni e perk](ARMI.md)
@@ -27,7 +32,7 @@ Lo ZIP contiene i quattro modelli USDZ dell’IPA, le dodici immagini PNG dell�
 
 ## Per giocare
 
-1. Accetta l’invito al repository e accedi a GitHub. Su Android scarica [l’APK](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.1/SoftWar-AR.apk). Su iPhone la [build di sviluppo](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.1/SoftWar-iOS-development.ipa) richiede un dispositivo incluso nel profilo di firma.
+1. Scegli la tua piattaforma nella sezione [Come ottenere l’app](#come-ottenere-lapp). Per accedere ai file privati accetta l’invito al repository e accedi a GitHub.
 2. Autorizza la fotocamera. In **SOLO** scegli il numero iniziale dei droni e l’incremento. Premi Avvia, ruota il telefono e inquadra una zona illuminata con dettagli visibili.
 3. Per ricaricare tocca il caricatore verticale a destra oppure **Ricarica**. I segmenti chiari rappresentano i colpi rimasti. A ogni fine orda puoi scegliere cure o scudo.
 4. Per il multiplayer scegli lo stesso server e la stessa modalità degli amici. Inserisci l’IPv4 privato comunicato dall’host. Chi crea la stanza condivide il codice alfanumerico di quattro caratteri. Per una prima prova fra iOS e Android scegliete un duello FFA.

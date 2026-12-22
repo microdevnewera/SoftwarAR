@@ -1,5 +1,13 @@
 # SoftWar AR · Registrazione iPhone
 
+**Parti da qui se giochi su iPhone.** L’accesso al repository serve a consultare i file. Per installare il gioco, l’organizzatore deve includere il tuo telefono nel profilo di firma della build.
+
+1. Chiedi all’organizzatore l’invito privato oppure usa il [modulo per Mac](#alternativa-senza-tailscale).
+2. Invia la richiesta una sola volta e attendi la conferma. Non pubblicare l’UDID su GitHub.
+3. Dopo l’approvazione, segui le istruzioni dell’organizzatore per installare la build compatibile. L’IPA di sviluppo scaricata da GitHub non si installa con un tocco.
+
+[Apple spiega come distribuire una build ai dispositivi registrati](https://developer.apple.com/documentation/xcode/distributing-apps-to-your-development-devices).
+
 ## Invito privato dal Raspberry
 
 L’organizzatore può generare un link personale monouso valido 24 ore. Aprilo con la connessione Tailscale autorizzata. Inserisci soprannome, email e UDID. In Finder seleziona l’iPhone e fai doppio clic sul modello sotto il nome per visualizzare l’UDID. Non serve la modalità sviluppatore per leggerlo.
