@@ -1,4 +1,4 @@
-# Armeria · Alfa 5.3
+# Armeria · Alfa 5.4
 
 Dalla terza orda i droni corazzati subiscono danni solo a scudo aperto. Aspetta la lente arancione.
 
@@ -22,7 +22,7 @@ Il tempo base di ricarica è 0,45 secondi. I perk possono ridurlo. In PvP, finch
 
 ## Perk in SOLO su iOS e Android
 
-[Ascolta la demo di 12 secondi](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-demo.wav) · [Scarica i 27 effetti in WAV](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-effetti.zip)
+[Ascolta la demo di 12 secondi](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-demo.wav) · [Scarica i 27 effetti in WAV](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-effetti.zip)
 
 | Arma | Quando si attiva | Effetto |
 | --- | --- | --- |

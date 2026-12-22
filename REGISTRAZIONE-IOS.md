@@ -1,6 +1,6 @@
 # SoftWar AR · Firma Ad Hoc per iPhone
 
-**[Scarica il modulo per richiedere la firma Ad Hoc](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/Richiesta-iPhone.html)**
+**[Scarica il modulo per richiedere la firma Ad Hoc](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/Richiesta-iPhone.html)**
 
 Per l’installazione Ad Hoc il profilo di distribuzione deve includere l’UDID del tuo iPhone. L’invito al repository permette di scaricare il modulo. L’IPA di sviluppo presente su GitHub è riservata ai dispositivi di sviluppo e non si installa con un tocco.
 
@@ -22,7 +22,7 @@ Il metodo opzionale con profilo iOS richiede una conferma nelle Impostazioni. È
 
 Il modulo guidato è disponibile come file privato da aprire sul Mac. Questa versione usa la tua app di posta e richiede conferma prima della spedizione.
 
-1. [Scarica il modulo](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/Richiesta-iPhone.html) e aprilo in Safari o Chrome sul Mac. Usa solo il file originale fornito dall’organizzatore.
+1. [Scarica il modulo](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/Richiesta-iPhone.html) e aprilo in Safari o Chrome sul Mac. Usa solo il file originale fornito dall’organizzatore.
 2. Segui le istruzioni nel modulo per copiare l’UDID dal Finder. Inserisci un soprannome, la tua email di risposta e l’UDID. Non inserire password o dati dell’account Apple.
 3. Premi **Cifra e prepara l’email**. Controlla che il testo della bozza contenga solo il blocco che inizia con SWAR1. e premi **Invia**. Se non hai configurato Mail, il modulo mostra il codice da copiare nella webmail.
 

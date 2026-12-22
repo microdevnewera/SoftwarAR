@@ -1,20 +1,20 @@
-# SoftWar AR · Alfa 5.3
+# SoftWar AR · Alfa 5.4
 
 Gioca in realtà aumentata contro le orde di droni o sfida gli amici in una stanza privata. SOLO funziona senza server.
 
-**[Scarica l’Alfa 5.3](https://github.com/microdevnewera/SoftwarAR/releases/tag/v1.0.0-alpha.5.3)** · [Novità e limiti](ALFA.md) · [Armeria e perk](ARMI.md) · [Registrazione iPhone](REGISTRAZIONE-IOS.md) · [Server locali](Server/README.md)
+**[Scarica l’Alfa 5.4](https://github.com/microdevnewera/SoftwarAR/releases/tag/v1.0.0-alpha.5.4)** · [Novità e limiti](ALFA.md) · [Armeria e perk](ARMI.md) · [Registrazione iPhone](REGISTRAZIONE-IOS.md) · [Server locali](Server/README.md)
 
 ## Come ottenere l’app
 
 ### Android
 
-[Scarica l’APK](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-AR.apk) e installalo sul telefono.
+[Scarica l’APK](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-AR.apk) e installalo sul telefono.
 
 ### iPhone · Richiesta di firma Ad Hoc
 
 Per provare SoftWar AR su iPhone serve una **build firmata Ad Hoc** che comprenda il tuo dispositivo. L’IPA di sviluppo nella release non si installa direttamente da GitHub.
 
-**[Scarica il modulo per richiedere la firma Ad Hoc](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/Richiesta-iPhone.html)**
+**[Scarica il modulo per richiedere la firma Ad Hoc](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/Richiesta-iPhone.html)**
 
 1. Apri il file HTML sul Mac in Safari o Chrome. Il modulo ti guida nella ricerca dell’UDID del tuo iPhone.
 2. Compila i campi, premi **Cifra e prepara l’email** e invia la bozza. Non inserire l’UDID nelle issue di GitHub.
@@ -22,11 +22,13 @@ Per provare SoftWar AR su iPhone serve una **build firmata Ad Hoc** che comprend
 
 Hai già un invito privato o non hai un Mac? Consulta la [guida per iPhone](REGISTRAZIONE-IOS.md).
 
-## Suoni dei cannoni
+## Mirino e suoni dei cannoni
 
-[Ascolta la demo di 12 secondi](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-demo.wav) · [Scarica i 27 effetti in WAV](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-effetti.zip)
+Il mirino è una piccola **X rossa** al centro dello schermo, sia in presa normale sia in mira. Resta uguale quando colpisci. Ogni cannone ha un attacco e una ricarica diversi. Il suono di conferma del colpo è più discreto.
 
-La demo presenta **Falco lunare**, **Aculeo**, **Asso di spade** e **Ultima parola**, in quest’ordine. I suoni sono stati sintetizzati per SoftWar AR. Ogni arma ha effetti dedicati per estrazione, sparo, fine caricatore e ricarica. I segnali dei perk aiutano a riconoscere una carica o un colpo potenziato senza distogliere lo sguardo dal bersaglio.
+[Ascolta la demo di 12 secondi](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-demo.wav) · [Scarica i 27 effetti in WAV](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-effetti.zip) · [Confronta gli spari della 5.3 e della 5.4](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-confronto.wav)
+
+La demo presenta **Falco lunare**, **Aculeo**, **Asso di spade** e **Ultima parola**, in quest’ordine. Nel confronto senti due spari per ogni arma, prima la 5.3 e poi la 5.4. I suoni sono stati sintetizzati per SoftWar AR. Ogni arma ha effetti dedicati per estrazione, sparo, fine caricatore e ricarica. I segnali dei perk aiutano a riconoscere una carica o un colpo potenziato senza distogliere lo sguardo dal bersaglio.
 
 In SOLO anche Android applica gli effetti dei quattro perk. Leggi [come attivarli](ARMI.md).
 
@@ -36,7 +38,7 @@ Dalla terza orda cerca il drone blu con le due piastre frontali. Lo scudo azzurr
 
 ## Armeria
 
-[Scarica tutti e quattro i cannoni](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/Armeria-SoftWar-5.3.zip) · [Danni e perk](ARMI.md)
+[Scarica tutti e quattro i cannoni](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/Armeria-SoftWar-5.4.zip) · [Danni e perk](ARMI.md)
 
 | Arma | Presa normale | In mira |
 | :---: | :---: | :---: |
@@ -47,7 +49,7 @@ Dalla terza orda cerca il drone blu con le due piastre frontali. Lo scudo azzurr
 
 Le immagini mostrano le quattro varianti da collezione. Ultima parola usa il modello *Hand Cannon Draft* di radka.t. In PvP il profilo standard ha 16 colpi, fino allo sblocco dell’armeria sul server dedicato.
 
-Lo ZIP contiene i quattro modelli USDZ dell’IPA, le dodici immagini PNG dell’APK, il catalogo e i crediti. Per verificare i file usa [le impronte SHA-256](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SHA256SUMS.txt).
+Lo ZIP contiene i quattro modelli USDZ dell’IPA, le dodici immagini PNG dell’APK, il catalogo e i crediti. Per verificare i file usa [le impronte SHA-256](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SHA256SUMS.txt).
 
 ## Menu sui telefoni
 
@@ -64,7 +66,7 @@ Lo ZIP contiene i quattro modelli USDZ dell’IPA, le dodici immagini PNG dell�
 
 ## Server locali
 
-[Windows x64](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-Windows-x64.zip) · [Mac Apple Silicon](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-macOS-arm64.zip) · [Raspberry Pi](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-Raspberry.zip) · [Raspberry con Home Assistant](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-Raspberry-HomeAssistant.zip)
+[Windows x64](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-Windows-x64.zip) · [Mac Apple Silicon](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-macOS-arm64.zip) · [Raspberry Pi](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-Raspberry.zip) · [Raspberry con Home Assistant](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-Raspberry-HomeAssistant.zip)
 
 Per le partite usa UDP 42770 su LAN o Tailscale privata. Non inoltrare la porta sul router. L’host mobile opzionale offre Ultima parola standard. Il server dedicato gestisce lo sblocco dell’armeria e le impostazioni di partita. Consulta la [guida all’avvio](Server/README.md).
 

@@ -1,23 +1,23 @@
-# SoftWar AR · Alfa 5.3
+# SoftWar AR · Alfa 5.4
 
-**Build di prova per il gruppo privato.** [Scarica i pacchetti](https://github.com/microdevnewera/SoftwarAR/releases/tag/v1.0.0-alpha.5.3). Il file SHA256SUMS.txt contiene le impronte dei file della release.
+**Build di prova per il gruppo privato.** [Scarica i pacchetti](https://github.com/microdevnewera/SoftwarAR/releases/tag/v1.0.0-alpha.5.4). Il file SHA256SUMS.txt contiene le impronte dei file della release.
 
 | Piattaforma | Disponibilità |
 | --- | --- |
-| iOS 17+ · 1.0 build 19 | SOLO con ARKit, FFA, 3v3 e host opzionale. IPA con firma di sviluppo. |
-| Android · build 15 | SOLO e duello FFA sui dispositivi compatibili con il rilevamento dei volti. APK con firma di prova. |
+| iOS 17+ · 1.0 build 20 | SOLO con ARKit, FFA, 3v3 e host opzionale. IPA con firma di sviluppo. |
+| Android · build 16 | SOLO e duello FFA sui dispositivi compatibili con il rilevamento dei volti. APK con firma di prova. |
 | Raspberry, Mac e Windows | Server UDP per FFA e 3v3. Il server invia anche il numero del giocatore che ha causato il danno. |
 
-**iPhone** · [Scarica il modulo per la firma Ad Hoc](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/Richiesta-iPhone.html). Aprilo sul Mac e invia la richiesta cifrata. Dopo l’approvazione, l’organizzatore registra l’UDID e prepara una build firmata per i dispositivi ammessi. L’IPA di sviluppo non si installa direttamente da GitHub. [Leggi la procedura](https://github.com/microdevnewera/SoftwarAR/blob/main/REGISTRAZIONE-IOS.md).
+**iPhone** · [Scarica il modulo per la firma Ad Hoc](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/Richiesta-iPhone.html). Aprilo sul Mac e invia la richiesta cifrata. Dopo l’approvazione, l’organizzatore registra l’UDID e prepara una build firmata per i dispositivi ammessi. L’IPA di sviluppo non si installa direttamente da GitHub. [Leggi la procedura](https://github.com/microdevnewera/SoftwarAR/blob/main/REGISTRAZIONE-IOS.md).
 
-## Novità della 5.3
+## Novità della 5.4
 
-[Ascolta la demo di 12 secondi](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-demo.wav) · [Scarica i 27 effetti in WAV](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.3/SoftWar-effetti.zip)
+[Ascolta la demo di 12 secondi](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-demo.wav) · [Scarica i 27 effetti in WAV](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-effetti.zip) · [Confronta gli spari della 5.3 e della 5.4](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.4/SoftWar-confronto.wav)
 
-- 27 effetti sintetizzati per SoftWar AR su entrambe le piattaforme. Ogni cannone ha il suo suono di sparo e di ricarica. La demo riproduce Falco lunare, Aculeo, Asso di spade e Ultima parola.
-- In SOLO su Android entrano in gioco le cariche di Falco lunare, il veleno di Aculeo, Memento Mori e Firefly di Asso di spade e Fan Fire di Ultima parola. Gli scudi chiusi bloccano anche il veleno e il danno ad area.
-- In PvP i segnali di attivazione dei perk dipendono dalle conferme del server. Per provare le quattro varianti serve un server dedicato con l’armeria sbloccata.
-- Chi ospita una stanza con il server dell’Alfa 5.2 può continuare a usarlo. Per questa versione basta aggiornare le app.
+- In SOLO e PvP il mirino è una piccola X rossa. Non cambia forma o colore quando colpisci un bersaglio. La precisione e le aree di tocco restano invariate.
+- Dieci dei 27 effetti sintetizzati per SoftWar AR sono stati aggiornati. Ogni cannone ha uno sparo e una ricarica distinti. Sono cambiati anche il colpo paracausale e il colpo potenziato di Asso di spade. La conferma dell’impatto ha un volume più basso.
+- Nel confronto audio si sentono due spari per ciascuna arma, prima la 5.3 e poi la 5.4. L’ordine è Falco lunare, Aculeo, Asso di spade e Ultima parola.
+- I server dell’Alfa 5.3 sono compatibili. Basta aggiornare le app.
 
 ## Droni corazzati
 
