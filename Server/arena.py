@@ -26,6 +26,7 @@ class Player:
     ready: float = 0
     revive: float = 0
     hit: bool = False
+    last_source: tuple = ()
     poison: object = None
     magazines: dict = field(default_factory=dict)
     equipped: str = ""
@@ -95,6 +96,7 @@ class Arena:
         self.packets = 0
 
     def hurt(self, victim, source, damage, now):
+        victim.last_source = source.addr
         victim.hp = max(0, victim.hp - damage)
         if not victim.hp:
             victim.poison = None
@@ -120,6 +122,7 @@ class Arena:
                         p.poison = None
                 if not p.hp and now >= p.revive:
                     p.hp = 100
+                    p.last_source = ()
             if not room:
                 del self.rooms[code]
                 self.unlocked.discard(code)
@@ -231,7 +234,8 @@ class Arena:
                 me.reload(weapon, now)
         scores = [room[i].kills if i in room else -1 for i in range(1, 7)]
         hit, me.hit = me.hit, False
-        return dict(ammo=me.magazines.get(me.equipped), loading=bool(me.load_end),
+        attacker = next((i for i,p in room.items() if p.addr == me.last_source), 0)
+        return dict(attacker=attacker, ammo=me.magazines.get(me.equipped), loading=bool(me.load_end),
                     charge=me.charge if me.equipped == "Hawkmoon" else 0,
                     mori=me.mori, earned=me.earned, fan=me.fan, firefly=me.firefly,
                     poison=me.poison.left if me.poison else 0, unlocked=code in self.unlocked, hz=self.hz, seq=seq, code=code, id=uid, hp=me.hp, scores=scores, active=active, hit=hit)

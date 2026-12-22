@@ -172,3 +172,13 @@ def test_reload_every_weapon_both_modes():
                 assert not play(5, 3.02, 5)["hit"]
                 full = play(6, 4 + weapon["reload"])
                 assert not full["loading"] and full["ammo"] == capacity
+
+
+def test_attacker_is_room_slot_not_address_and_clears_on_respawn():
+    arena = Arena()
+    code = action(arena, 1, 1, "create")["code"]
+    assert action(arena, 2, 1, "join", code)["attacker"] == 0
+    arena.unlocked.add(code)
+    assert action(arena, 1, 2, "play", code, 2)["hit"]
+    assert action(arena, 2, 3, "play", code)["attacker"] == 1
+    assert action(arena, 2, 7, "play", code)["attacker"] == 0
