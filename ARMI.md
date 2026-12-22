@@ -1,4 +1,6 @@
-# Armeria · Alfa 5.1
+# Armeria · Alfa 5.2
+
+Dalla terza orda i droni corazzati subiscono danni solo a scudo aperto. Aspetta la lente arancione.
 
 Ogni giocatore parte con 100 PF. I conteggi indicano impatti diretti su 100 PF senza scudo o perk attivi. Una raffica può contenere più impatti. I droni iniziano con 100 PF e ne guadagnano 5 per ogni nuova orda.
 
