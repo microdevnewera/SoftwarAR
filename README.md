@@ -6,8 +6,21 @@ Gioca in realtà aumentata contro le orde di droni o sfida gli amici in una stan
 
 ## Come ottenere l’app
 
-- **Android** · [Scarica l’APK](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.1/SoftWar-AR.apk) e installalo sul telefono.
-- **iPhone** · [Richiedi l’accesso per il tuo iPhone](REGISTRAZIONE-IOS.md). Aspetta la conferma dell’organizzatore e le istruzioni per la build firmata per il tuo dispositivo. L’IPA di sviluppo nella release è riservata ai dispositivi già inclusi nella firma. Scaricarla da GitHub non installa il gioco.
+### Android
+
+[Scarica l’APK](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.1/SoftWar-AR.apk) e installalo sul telefono.
+
+### iPhone · Richiesta di firma Ad Hoc
+
+Per provare SoftWar AR su iPhone serve una **build firmata Ad Hoc** che comprenda il tuo dispositivo. L’IPA di sviluppo nella release non si installa direttamente da GitHub.
+
+**[Scarica il modulo per richiedere la firma Ad Hoc](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.1/Richiesta-iPhone.html)**
+
+1. Apri il file HTML sul Mac in Safari o Chrome. Il modulo ti guida nella ricerca dell’UDID del tuo iPhone.
+2. Compila i campi, premi **Cifra e prepara l’email** e invia la bozza. Non inserire l’UDID nelle issue di GitHub.
+3. Attendi la conferma. Se approva la richiesta, l’organizzatore registra l’UDID presso Apple, lo include nel profilo Ad Hoc e ti invia le istruzioni per la versione firmata.
+
+Hai già un invito privato o non hai un Mac? Consulta la [guida per iPhone](REGISTRAZIONE-IOS.md).
 
 ## Armeria
 
@@ -32,7 +45,7 @@ Lo ZIP contiene i quattro modelli USDZ dell’IPA, le dodici immagini PNG dell�
 
 ## Per giocare
 
-1. Scegli la tua piattaforma nella sezione [Come ottenere l’app](#come-ottenere-lapp). Per accedere ai file privati accetta l’invito al repository e accedi a GitHub.
+1. Per accedere ai file privati accetta l’invito al repository e accedi a GitHub.
 2. Autorizza la fotocamera. In **SOLO** scegli il numero iniziale dei droni e l’incremento. Premi Avvia, ruota il telefono e inquadra una zona illuminata con dettagli visibili.
 3. Per ricaricare tocca il caricatore verticale a destra oppure **Ricarica**. I segmenti chiari rappresentano i colpi rimasti. A ogni fine orda puoi scegliere cure o scudo.
 4. Per il multiplayer scegli lo stesso server e la stessa modalità degli amici. Inserisci l’IPv4 privato comunicato dall’host. Chi crea la stanza condivide il codice alfanumerico di quattro caratteri. Per una prima prova fra iOS e Android scegliete un duello FFA.

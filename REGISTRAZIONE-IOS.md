@@ -1,12 +1,12 @@
-# SoftWar AR · Registrazione iPhone
+# SoftWar AR · Firma Ad Hoc per iPhone
 
-**Parti da qui se giochi su iPhone.** L’accesso al repository serve a consultare i file. Per installare il gioco, l’organizzatore deve includere il tuo telefono nel profilo di firma della build.
+**[Scarica il modulo per richiedere la firma Ad Hoc](https://github.com/microdevnewera/SoftwarAR/releases/download/v1.0.0-alpha.5.1/Richiesta-iPhone.html)**
 
-1. Chiedi all’organizzatore l’invito privato oppure usa il [modulo per Mac](#alternativa-senza-tailscale).
-2. Invia la richiesta una sola volta e attendi la conferma. Non pubblicare l’UDID su GitHub.
-3. Dopo l’approvazione, segui le istruzioni dell’organizzatore per installare la build compatibile. L’IPA di sviluppo scaricata da GitHub non si installa con un tocco.
+Per l’installazione Ad Hoc il profilo di distribuzione deve includere l’UDID del tuo iPhone. L’invito al repository permette di scaricare il modulo. L’IPA di sviluppo presente su GitHub è riservata ai dispositivi di sviluppo e non si installa con un tocco.
 
-[Apple spiega come distribuire una build ai dispositivi registrati](https://developer.apple.com/documentation/xcode/distributing-apps-to-your-development-devices).
+Se hai già ricevuto un invito personale, usa quel link. In alternativa [segui la procedura per Mac](#alternativa-senza-tailscale). Invia una sola richiesta. Dopo l’approvazione, l’organizzatore registra il dispositivo presso Apple e prepara una versione firmata Ad Hoc per gli iPhone ammessi. Attendi le istruzioni prima di procedere.
+
+[Apple spiega come funziona il profilo Ad Hoc](https://developer.apple.com/help/account/provisioning-profiles/create-an-ad-hoc-provisioning-profile/).
 
 ## Invito privato dal Raspberry
 
